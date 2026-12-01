@@ -11,7 +11,7 @@ Percebi que precisava de uma senha diferente para cada site e queria parar de co
 - **V1 (HTML):** a primeira versão foi um programinha em HTML, a linguagem que mais domino. Serviu para validar a ideia de forma rápida.
 - **Versão para Linux (este repositório):** depois que o app ficou pronto e configurado, fiz a versão para Linux, em Java (Swing), com a lógica de geração separada da interface.
 
-> _(Adicione aqui um print da janela do app.)_
+<img width="1366" height="736" alt="gerador" src="https://github.com/user-attachments/assets/7f36dc52-c02d-41fe-a931-51f7124f131b" />
 
 ## Funcionalidades
 
